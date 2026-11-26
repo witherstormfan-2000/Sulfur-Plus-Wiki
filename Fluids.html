@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fluids | Sulfur Plus</title><link rel="stylesheet" href="style.css"></head><body><header><a class="brand" href="index.html"><img src="assets/sulfur_amulet.png" alt="">Sulfur Plus</a><a class="cta" href="https://www.curseforge.com/minecraft/mc-mods/sulfur-plus">CurseForge</a></header><div class="layout"><nav aria-label="Documentation"><small>Documentation · v1.0.0</small><a class="" href="index.html">Overview</a><a class="" href="Getting-Started.html">Getting started</a><a class="" href="Dimension-and-Biomes.html">Dimension &amp; biomes</a><a class="" href="Structures.html">Structures</a><a class="" href="Equipment.html">Equipment</a><a class="" href="Blocks-and-Materials.html">Blocks &amp; materials</a><a class="active" href="Fluids.html">Fluids</a><a class="" href="Creatures-and-Amulet.html">Creatures &amp; amulet</a><a class="" href="Recipes.html">Recipes</a><a class="" href="Development-and-Support.html">Development &amp; support</a><a class="" href="Registry-Reference.html">Registry reference</a></nav><main><div class="eyebrow">Sulfur Plus / Fluids</div><h1>Fluids and lakes</h1>
+<table>
+<thead>
+<tr>
+  <th>Fluid</th>
+  <th>Description</th>
+  <th>Bucket ID</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Molten Sulfur</td>
+  <td>Yellow sulfur-themed liquid</td>
+  <td><code>moltensulfer_bucket</code></td>
+</tr>
+<tr>
+  <td>Sulfuric Acid</td>
+  <td>Chemical-themed liquid</td>
+  <td><code>sulfuricacid_bucket</code></td>
+</tr>
+<tr>
+  <td>Sulfur Monochloride</td>
+  <td>Orange chemical-themed liquid</td>
+  <td><code>sulfur_monochloride_bucket</code></td>
+</tr>
+</tbody>
+</table>
+<p>All three have custom fluid registrations, buckets and lake generation configurations. Do not assume they behave like water or lava; damage and other gameplay properties have not been play-tested.</p>
+<h2>Generation configuration</h2>
+<ul>
+<li><code>moltensulferlake_biome_modifier.json</code>: <code>{&quot;type&quot;: &quot;forge:add_features&quot;, &quot;biomes&quot;: [&quot;sulfur_cube_smelting:sulfercavehot&quot;, &quot;sulfur_caves&quot;], &quot;features&quot;: &quot;sulfur_cube_smelting:moltensulferlake&quot;, &quot;step&quot;: &quot;lakes&quot;}</code></li>
+<li><code>sulfur_monochloridelake_biome_modifier.json</code>: <code>{&quot;type&quot;: &quot;forge:add_features&quot;, &quot;biomes&quot;: [&quot;sulfur_cube_smelting:pyrite_caverns&quot;, &quot;sulfur_cube_smelting:bornite_caverns&quot;, &quot;sulfur_cube_smelting:cinnabarplains&quot;], &quot;features&quot;: &quot;sulfur_cube_smelting:sulfur_monochloridelake&quot;, &quot;step&quot;: &quot;lakes&quot;}</code></li>
+<li><code>sulfuric_acidlake_biome_modifier.json</code>: <code>{&quot;type&quot;: &quot;forge:add_features&quot;, &quot;biomes&quot;: [&quot;plains&quot;, &quot;desert&quot;, &quot;windswept_hills&quot;, &quot;forest&quot;, &quot;taiga&quot;, &quot;badlands&quot;, &quot;wooded_badlands&quot;, &quot;eroded_badlands&quot;, &quot;windswept_gravelly_hills&quot;, &quot;snowy_plains&quot;, &quot;sunflower_plains&quot;], &quot;features&quot;: &quot;sulfur_cube_smelting:sulfuric_acidlake&quot;, &quot;step&quot;: &quot;lakes&quot;}</code></li>
+</ul>
+<footer>Official Sulfur Plus documentation · <a href="https://www.curseforge.com/minecraft/mc-mods/sulfur-plus">CurseForge project</a></footer></main></div></body></html>
